@@ -1,0 +1,9 @@
+{
+  "_id": {
+    "$oid": "68c039f25524126e34eec4c3"
+  },
+  "product_id": "P004",
+  "stock_quantity": 40,
+  "product_name": "Aloevera gel",
+  "price": 3000
+}

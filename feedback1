@@ -1,0 +1,12 @@
+{
+  "_id": {
+    "$oid": "68c0368b5524126e34eec4ba"
+  },
+  "feedback_id": "F001",
+  "customer_id": "C001",
+  "booking_id": "B001",
+  "comments": "Excellent haircut!",
+  "rating": 5,
+  "staff_ID": null,
+  "staff_id": "S001"
+}

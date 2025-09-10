@@ -1,0 +1,12 @@
+{
+  "_id": {
+    "$oid": "68c0370a5524126e34eec4bf"
+  },
+  "feedback_id": "F006",
+  "customer_id": "C006",
+  "booking_id": "B006",
+  "comments": "Hair spa was nice but a bit long.",
+  "rating": 4,
+  "staff_ID": null,
+  "staff_id": "S006"
+}

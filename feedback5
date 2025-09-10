@@ -1,0 +1,12 @@
+{
+  "_id": {
+    "$oid": "68c036f05524126e34eec4be"
+  },
+  "feedback_id": "F005",
+  "customer_id": "C005",
+  "booking_id": "B005",
+  "comments": "Manicure was perfect!",
+  "rating": 5,
+  "staff_ID": null,
+  "staff_id": "S005"
+}

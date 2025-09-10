@@ -1,0 +1,10 @@
+{
+  "_id": {
+    "$oid": "68c042e25524126e34eec4db"
+  },
+  "payment_id": "PM006",
+  "customer_id": "C006",
+  "amount": 1800,
+  "date": "2025-09-09",
+  "time": "15:50"
+}

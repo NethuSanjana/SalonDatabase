@@ -1,0 +1,9 @@
+{
+  "_id": {
+    "$oid": "68c10606ab29255667eec4ac"
+  },
+  "staff_id": "S004",
+  "staff_name": "Sasha Silva",
+  "bio": "6 years experience in hair styling",
+  "specialization": "Haircuts & Extensions"
+}

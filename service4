@@ -1,0 +1,10 @@
+{
+  "_id": {
+    "$oid": "68c033f75524126e34eec4b2"
+  },
+  "service_ID": "SV004",
+  "service_name": "manicure",
+  "description": "Basic manicure service",
+  "price": "Rs.1000",
+  "duration_mins": "30"
+}

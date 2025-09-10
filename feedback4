@@ -1,0 +1,12 @@
+{
+  "_id": {
+    "$oid": "68c036da5524126e34eec4bd"
+  },
+  "feedback_id": "F004",
+  "customer_id": "C004",
+  "booking_id": "B004",
+  "comments": "Service cancelled due to emergency.",
+  "rating": 3,
+  "staff_ID": null,
+  "staff_id": "S004"
+}

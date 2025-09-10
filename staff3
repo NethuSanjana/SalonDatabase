@@ -1,0 +1,9 @@
+{
+  "_id": {
+    "$oid": "68c105f5ab29255667eec4ab"
+  },
+  "staff_id": "S003",
+  "staff_name": "Dilani Jayasinghe",
+  "bio": "4 years experience in skincare",
+  "specialization": "Facial Treatments"
+}

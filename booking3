@@ -1,0 +1,12 @@
+{
+  "_id": {
+    "$oid": "68c03f3f5524126e34eec4c6"
+  },
+  "booking_id": "B003",
+  "customer_id": "C003",
+  "service_id": "SV003",
+  "bookingstatus": "Confirmed",
+  "create_date": "2025-09-09",
+  "time": "12:00",
+  "staff_id": "S003"
+}

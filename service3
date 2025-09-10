@@ -1,0 +1,10 @@
+{
+  "_id": {
+    "$oid": "68c033f75524126e34eec4b1"
+  },
+  "service_ID": "SV003",
+  "service_name": "Facial",
+  "description": "Refreshing facial treatment",
+  "price": "Rs.2000",
+  "duration_mins": "60"
+}

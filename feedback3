@@ -1,0 +1,12 @@
+{
+  "_id": {
+    "$oid": "68c036c35524126e34eec4bc"
+  },
+  "feedback_id": "F003",
+  "customer_id": "C003",
+  "booking_id": "B003",
+  "comments": "Very relaxing facial.",
+  "rating": 5,
+  "staff_ID": null,
+  "staff_id": "S003"
+}

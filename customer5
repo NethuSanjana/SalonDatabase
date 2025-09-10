@@ -1,0 +1,14 @@
+{
+  "_id": {
+    "$oid": "68c02d6b5524126e34eec4ad"
+  },
+  "customer_ID": "C005",
+  "email": "sasha@gmail.com",
+  "password": "sasha@123",
+  "phone_no": "0765678901",
+  "name": {
+    "first_name": "Sasha",
+    "last_name": "Silva"
+  },
+  "wishlist_ID": "W005"
+}

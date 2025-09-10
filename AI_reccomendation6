@@ -1,0 +1,9 @@
+{
+  "_id": {
+    "$oid": "68c0411c5524126e34eec4cf"
+  },
+  "recommendation_id": "R006",
+  "recommendation_service": "Haircut",
+  "customer_id": "C006",
+  "face_shape": "diamond"
+}

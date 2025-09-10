@@ -1,0 +1,9 @@
+{
+  "_id": {
+    "$oid": "68c039235524126e34eec4c2"
+  },
+  "product_id": "P003",
+  "stock_quantity": 20,
+  "product_name": "Conditioner",
+  "price": 1500
+}

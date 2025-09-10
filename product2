@@ -1,0 +1,9 @@
+{
+  "_id": {
+    "$oid": "68c038f85524126e34eec4c1"
+  },
+  "product_id": "P002",
+  "stock_quantity": 30,
+  "product_name": "Hair Gel",
+  "price": 800
+}

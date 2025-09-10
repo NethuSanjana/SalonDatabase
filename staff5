@@ -1,0 +1,9 @@
+{
+  "_id": {
+    "$oid": "68c10614ab29255667eec4ad"
+  },
+  "staff_id": "S005",
+  "staff_name": "Amaya Kumara",
+  "bio": "2 years experience in makeup",
+  "specialization": "Bridal Makeup"
+}

@@ -1,0 +1,11 @@
+{
+  "_id": {
+    "$oid": "68c034f55524126e34eec4b5"
+  },
+  "wishlist_id": "W002",
+  "customer_id": "C002",
+  "service_id": [
+    "SV003",
+    "SV004"
+  ]
+}

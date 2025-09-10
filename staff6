@@ -1,0 +1,9 @@
+{
+  "_id": {
+    "$oid": "68c10623ab29255667eec4ae"
+  },
+  "staff_id": "S006",
+  "staff_name": "Isha Perera",
+  "bio": "5 years experience in haircare",
+  "specialization": "Hair Treatments"
+}

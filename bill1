@@ -1,0 +1,11 @@
+{
+  "_id": {
+    "$oid": "68c184f3b2cf7edbaeeec4a9"
+  },
+  "bill_id": "BL001",
+  "booking_id": "B001",
+  "service_id": "SV001",
+  "total_amount": "Rs.800",
+  "generate_date": "2025-09-09",
+  "generate_time": "10:45"
+}

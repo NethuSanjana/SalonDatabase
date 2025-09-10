@@ -1,0 +1,9 @@
+{
+  "_id": {
+    "$oid": "68c041405524126e34eec4d2"
+  },
+  "recommendation_id": "R009",
+  "recommendation_service": "Eyebrow Shape",
+  "customer_id": "C003",
+  "face_shape": "long"
+}

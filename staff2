@@ -1,0 +1,9 @@
+{
+  "_id": {
+    "$oid": "68c105e8ab29255667eec4aa"
+  },
+  "staff_id": "S002",
+  "staff_name": "Nisha Fernando",
+  "bio": "3 years experience in hair coloring",
+  "specialization": "Hair Coloring"
+}

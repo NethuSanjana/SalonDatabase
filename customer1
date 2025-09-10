@@ -1,0 +1,14 @@
+{
+  "_id": {
+    "$oid": "68c02d6b5524126e34eec4a9"
+  },
+  "customer_ID": "C001",
+  "email": "nethu@gmail.com",
+  "password": "nethu@123",
+  "phone_no": "0713345723",
+  "name": {
+    "first_name": "Nethu",
+    "last_name": "Fernando"
+  },
+  "wishlist_ID": "W001"
+}

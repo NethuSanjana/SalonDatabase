@@ -1,0 +1,10 @@
+{
+  "_id": {
+    "$oid": "68c033f75524126e34eec4af"
+  },
+  "service_ID": "SV001",
+  "service_name": "Haircut",
+  "description": "Basic haircut service",
+  "price": "Rs.800",
+  "duration_mins": "45"
+}

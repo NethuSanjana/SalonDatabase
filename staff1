@@ -1,0 +1,9 @@
+{
+  "_id": {
+    "$oid": "68c105d9ab29255667eec4a9"
+  },
+  "staff_id": "S001",
+  "staff_name": "Amara Perera",
+  "bio": "5 years experience in hair styling",
+  "specialization": "Haircuts & Coloring"
+}

@@ -1,0 +1,10 @@
+{
+  "_id": {
+    "$oid": "68c033f75524126e34eec4b0"
+  },
+  "service_ID": "SV002",
+  "service_name": "Hair coloring",
+  "description": "Hair coloring with natural dyes",
+  "price": "Rs.8000",
+  "duration_mins": "90"
+}

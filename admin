@@ -1,0 +1,7 @@
+{
+  "_id": {
+    "$oid": "68c00f944f51d9e22eeec4a9"
+  },
+  "admin_id": "A001",
+  "password": "admin@123"
+}
